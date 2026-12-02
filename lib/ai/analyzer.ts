@@ -15,7 +15,7 @@ export async function analyzeOutfit(file: File): Promise<AnalysisResult> {
   if (isRealAiEnabled()) {
     try {
       const protocol = (process.env.NEXT_PUBLIC_AI_PROTOCOL || 'gemini') as VisionProtocol;
-      // 优先走服务端代理（密钥不暴露在前端）；没有代理才直连并携带 key
+      // 优先走服务端代理（密钥不暴露在前端）；无代理则直连端点并携带访问令牌（如自建中转）
       const proxyUrl = (process.env.NEXT_PUBLIC_AI_PROXY_URL || '').trim();
       const viaProxy = Boolean(proxyUrl);
       const endpoint = viaProxy
