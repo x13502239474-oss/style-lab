@@ -9,8 +9,16 @@ export default function TopBar() {
   return (
     <>
       <header className="flex items-center justify-between px-6 pb-4 pt-6">
-        <Link href="/" className="editorial-title text-[15px] tracking-[0.04em]">
-          STYLE <span className="text-muted">/</span> 穿搭研究所
+        <Link href="/" className="flex items-center gap-2.5">
+          {/* 衣架意象 logo 图标 */}
+          <svg width="22" height="22" viewBox="0 0 120 120" fill="none" aria-hidden="true" className="shrink-0">
+            <path d="M60 30 C60 30 60 36 60 40" stroke="#252525" strokeWidth="5" strokeLinecap="round" />
+            <path d="M38 76 L60 52 L82 76" stroke="#252525" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+            <line x1="44" y1="70" x2="76" y2="70" stroke="#89917B" strokeWidth="4.5" strokeLinecap="round" />
+          </svg>
+          <span className="editorial-title text-[15px] tracking-[0.04em]">
+            STYLE <span className="text-muted">/</span> 穿搭研究所
+          </span>
         </Link>
         <button
           type="button"
