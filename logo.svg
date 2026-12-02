@@ -1,0 +1,12 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="120" rx="0" fill="#F7F5F0"/>
+  <!-- 极简衣架意象：衣架钩 + 肩部线条，融合字母 S 的曲线 -->
+  <!-- 衣架钩 -->
+  <path d="M60 30 C60 30 60 36 60 40" stroke="#252525" stroke-width="3" stroke-linecap="round"/>
+  <!-- 衣架肩部（对称斜线，构成 A 形 / 衣架轮廓） -->
+  <path d="M38 76 L60 52 L82 76" stroke="#252525" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 横杆 -->
+  <line x1="44" y1="70" x2="76" y2="70" stroke="#89917B" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- 底部字标衬线 S 的点缀 -->
+  <path d="M60 84 L60 96" stroke="#89917B" stroke-width="2" stroke-linecap="round"/>
+</svg>

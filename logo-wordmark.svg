@@ -1,0 +1,15 @@
+<svg width="320" height="80" viewBox="0 0 320 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="80" fill="#F7F5F0"/>
+  <!-- 左侧图标：衣架意象（缩小版） -->
+  <g transform="translate(10,10)">
+    <path d="M30 10 C30 10 30 14 30 18" stroke="#252525" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M14 48 L30 28 L46 48" stroke="#252525" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="19" y1="43" x2="41" y2="43" stroke="#89917B" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <!-- 分隔竖线 -->
+  <line x1="70" y1="20" x2="70" y2="60" stroke="#E9E3D9" stroke-width="1"/>
+  <!-- 字标 STYLE -->
+  <text x="88" y="42" font-family="Georgia, 'Times New Roman', serif" font-size="28" letter-spacing="6" fill="#252525" font-weight="bold">STYLE</text>
+  <!-- 副标 穿搭研究所 -->
+  <text x="90" y="62" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12" letter-spacing="5" fill="#858078">穿搭研究所</text>
+</svg>
