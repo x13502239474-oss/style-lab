@@ -142,7 +142,7 @@ export default function AnalyzePage() {
           )}
 
           <p className="mt-4 text-center text-[11px] leading-relaxed text-muted">
-            照片仅在你的设备内处理，不会上传或保存。
+            AI 模式下照片会上传至视觉模型服务商用于本次分析，不会保存。
           </p>
         </div>
       )}
@@ -159,13 +159,13 @@ export default function AnalyzePage() {
             <div className="flex items-center gap-2">
               <span className={`h-1.5 w-1.5 ${result.mode === 'demo' ? 'bg-muted' : 'bg-olive'}`} />
               <span className="editorial-label">
-                {result.mode === 'demo' ? 'DEMO ANALYSIS' : 'AI ANALYSIS'}
+                {result.mode === 'demo' ? 'DEMO ANALYSIS' : 'AI VISION ANALYSIS'}
               </span>
             </div>
             <p className="mt-1.5 text-[11px] leading-relaxed text-muted">
               {result.mode === 'demo'
                 ? '演示分析 · 基于照片色彩特征生成，非真实 AI 视觉识别'
-                : '由视觉模型生成的分析结果'}
+                : `由 ${result.provider === 'gemini' ? 'Google Gemini' : result.provider === 'openai' ? '视觉模型' : 'AI'} 分析 · 模型 ${result.model || '未知'}`}
             </p>
           </div>
 

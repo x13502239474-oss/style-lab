@@ -38,6 +38,9 @@ export interface AnalysisResult {
   summary: string;
   observed: ObservedInfo;
   disclaimer?: string;
+  /** 真实 AI 时记录服务商与模型名，用于结果页如实展示 */
+  provider?: 'gemini' | 'openai' | 'demo';
+  model?: string;
 }
 
 /** 从图片中提取的客观色彩特征，是演示模式推理的依据。 */

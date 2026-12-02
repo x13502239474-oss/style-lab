@@ -1,0 +1,12 @@
+name = "style-lab-gemini-proxy"
+main = "gemini-proxy.js"
+compatibility_date = "2026-11-01"
+
+# 部署后把 workers.dev 地址填进前端 NEXT_PUBLIC_AI_PROXY_URL
+
+[vars]
+# 允许的来源（逗号分隔）。部署时改成你的站点真实地址。
+ALLOWED_ORIGINS = "https://x13502239474-oss.github.io,http://localhost:3000,http://localhost:3100"
+
+# ⚠️ GEMINI_API_KEY 不要写在这里，用命令设置：
+#   wrangler secret put GEMINI_API_KEY
